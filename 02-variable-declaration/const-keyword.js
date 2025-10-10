@@ -2,6 +2,7 @@
 
 console.log(num); // hoisted nut in TDZ -> ReferenceError: Cannot access 'num' before initialization
 
+// const marks; // cannot just declare -> SyntaxError: Missing initializer in const declaration
 const num = 10;
 
 // const num = 20; // redeclaration not allowed -> SyntaxError: Identifier 'num' has already been declared
