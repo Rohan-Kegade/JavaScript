@@ -14,3 +14,4 @@ function greet() {
 }
 
 console.log(typeof greet); // function
+
