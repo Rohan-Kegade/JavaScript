@@ -1,0 +1,1 @@
+console.log(typeof((123456).toPrecision(4)))

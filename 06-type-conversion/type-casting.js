@@ -39,5 +39,6 @@ console.log(Boolean(null));      // false
 console.log(parseInt("123")); //  123
 console.log(parseInt("123xx")); // 123
 console.log(parseInt("xx123")); // NaN
+console.log(parseInt("")); // NaN
 
 console.log(parseFloat("3.14")); //→ converts to floating-point number.

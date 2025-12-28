@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Internal Script -->
+    <script>
+      const btn = document.getElementById("btn");
+
+      btn.onclick = function () {
+        alert("This is Internal JavaScript");
+      };
+    </script>
+
+    <!-- External Script: use defer to allow html to load -->
+    <!-- <script src="scripts/app.js" defer></script> -->
+  </head>
+  <body>
+    <h1>This is a Test Project</h1>
+    <!-- inline JS  -->
+    <!-- <button id="btn" onclick="alert('This is Inline JavaScript')"> -->
+    <!-- Click Me -->
+    <!-- </button> -->
+    <button type="submit" id="btn">Click Me</button>
+  </body>
+  <!-- External Script: After Html is loaded -->
+  <script src="scripts/app.js"></script>
+</html>
